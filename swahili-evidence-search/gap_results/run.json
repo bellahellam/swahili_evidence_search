@@ -1,0 +1,30 @@
+{
+ "models": {
+  "e5-large": {
+   "id": "intfloat/multilingual-e5-large",
+   "rev": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+   "pool": "mean",
+   "q": "query: ",
+   "d": "passage: "
+  },
+  "bge-m3": {
+   "id": "BAAI/bge-m3",
+   "rev": "5617a9f61b028005a4858fdac845db406aefb181",
+   "pool": "cls",
+   "q": "",
+   "d": ""
+  },
+  "afrie5": {
+   "id": "McGill-NLP/AfriE5-Large-instruct",
+   "rev": "0d7a51373bacc776c5f41696116c6c9100dcde72",
+   "pool": "mean",
+   "q": "Instruct: Retrieve sentences that are semantically consistent with the input.\nQuery: ",
+   "d": ""
+  }
+ },
+ "nllb": [
+  "facebook/nllb-200-distilled-1.3B",
+  "7be3e24664b38ce1cac29b8aeed6911aa0cf0576"
+ ],
+ "queries_sha256": "2c4914d75b49eb4e20d14daeeedf4a035d1a0e60053b2f12e0a7b28dc121fc9d"
+}

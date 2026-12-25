@@ -1,0 +1,338 @@
+{
+ "Abgaz_2023": {
+  "en": "How can monolithic software applications be broken up into microservices?",
+  "sw": "Jinsi gani monolithic programu maombi inaweza kugawanywa katika microservices?"
+ },
+ "Aouad_2024": {
+  "en": "How are patients involved as partners in rheumatology research?",
+  "sw": "Wagonjwa hushiriki jinsi gani katika utafiti wa magonjwa ya yabisi-kavu?"
+ },
+ "Appenzeller-Herzog_2019": {
+  "en": "How do the common treatments for Wilson disease compare in effectiveness?",
+  "sw": "Matibabu ya kawaida ya ugonjwa wa Wilson yana ufanisi gani?"
+ },
+ "Attai_2022": {
+  "en": "How is machine learning used to diagnose tropical diseases?",
+  "sw": "Kujifunza kwa mashine kunatumiwaje kugundua magonjwa ya kitropiki?"
+ },
+ "Bakker-Jacobs_2022": {
+  "en": "Which wound care interventions can nurses use in hospitals and in the community?",
+  "sw": "Ni matibabu gani ya majeraha ambayo wauguzi wanaweza kutumia katika hospitali na katika jumuiya?"
+ },
+ "Bech_2019": {
+  "en": "What role do nurses play in managing chronic inflammatory arthritis?",
+  "sw": "Wauguzi wana daraka gani katika kutibu yabisi-kavu?"
+ },
+ "Bindoli_2024a": {
+  "en": "How effective and safe are treatments for Still's disease?",
+  "sw": "Matibabu ya maradhi ya Still ni yenye matokeo na salama kadiri gani?"
+ },
+ "Bindoli_2024b": {
+  "en": "How effective and safe are treatments for macrophage activation syndrome in people with Still's disease?",
+  "sw": "Matibabu ya ugonjwa wa macrophage katika watu wenye ugonjwa wa Still yana matokeo gani na ni salama kadiri gani?"
+ },
+ "Boersma-van_Dam_2024": {
+  "en": "How common is post-traumatic stress disorder among people who have survived burns?",
+  "sw": "Ugonjwa wa kushuka moyo baada ya aksidenti ni wa kawaida kadiri gani miongoni mwa watu walioathiriwa na majeraha ya kuchomwa?"
+ },
+ "Bos_2018": {
+  "en": "Does cerebral small vessel disease increase the risk of dementia?",
+  "sw": "Je, ugonjwa wa mishipa midogo ya ubongo huongeza hatari ya kupatwa na ugonjwa wa akili?"
+ },
+ "Bosch_2021": {
+  "en": "Does imaging guidance improve injections and other procedures for rheumatic and musculoskeletal diseases?",
+  "sw": "Je, uchunguzi wa picha huboresha matibabu ya sindano na matibabu mengine ya magonjwa ya yabisi-kavu na misuli?"
+ },
+ "Bosch_2023": {
+  "en": "How useful is imaging for diagnosing and monitoring large vessel vasculitis?",
+  "sw": "Uchunguzi wa picha ni muhimu kadiri gani katika kugundua na kufuatilia mchochota wa mishipa mikubwa ya damu?"
+ },
+ "Brons_2024": {
+  "en": "How is machine learning used to personalise mobile health programmes that promote physical activity?",
+  "sw": "Jinsi gani ni kujifunza mashine kutumika kwa kubinafsisha programu za afya ya mkononi ambayo kukuza shughuli za kimwili?"
+ },
+ "Burska_2023": {
+  "en": "How is type I interferon activity measured in people with rheumatic and musculoskeletal diseases?",
+  "sw": "Utendaji wa interferon ya aina ya I hupimwaje kwa watu wenye magonjwa ya yabisi-kavu na misuli?"
+ },
+ "Butink_2023": {
+  "en": "Which non-drug interventions help people with rheumatic and musculoskeletal diseases stay in work?",
+  "sw": "Ni matibabu gani yasiyohusisha dawa yanayowasaidia watu wenye magonjwa ya baridi na misuli kubaki kazini?"
+ },
+ "Chakraborty_2023": {
+  "en": "What guidance exists for creating models in software engineering?",
+  "sw": "Ni mwongozo gani unaopatikana kwa ajili ya kuunda mifano katika uhandisi wa programu?"
+ },
+ "Chueca_2023": {
+  "en": "How is software engineering applied in the development of commercial computer games?",
+  "sw": "Uhandisi wa programu hutumiwaje katika maendeleo ya michezo ya kompyuta ya kibiashara?"
+ },
+ "Clarinval_2021": {
+  "en": "How is traffic data within cities visualised?",
+  "sw": "Data za trafiki ndani ya miji huonyeshwaje?"
+ },
+ "Cozim-Melges_2024": {
+  "en": "Which farming practices increase biodiversity?",
+  "sw": "Ni mazoea gani ya kilimo yanayoongeza utofauti wa viumbe?"
+ },
+ "Deckers_2022": {
+  "en": "Which techniques are used to write software specifications based on the problem domain?",
+  "sw": "Ni mbinu gani zinazotumiwa kuandika vipimo vya programu kulingana na uwanja wa tatizo?"
+ },
+ "Dolinska_2022": {
+  "en": "Can blood or urine tests accurately diagnose endometriosis?",
+  "sw": "Je, vipimo vya damu au mkojo vinaweza kugundua endometriosis kwa usahihi?"
+ },
+ "Donners_2021": {
+  "en": "How does the body process emicizumab, and how does this relate to how well it works?",
+  "sw": "Mwili hutumiaje emicizumab, na hilo linahusianaje na jinsi inavyofanya kazi?"
+ },
+ "Dornauer_2023": {
+  "en": "How can mobile web apps be made to use less energy?",
+  "sw": "Jinsi gani programu za simu za mkononi zinaweza kutumiwa kwa matumizi ya chini ya nishati?"
+ },
+ "Eggmann_2023": {
+  "en": "How does irradiation affect how well resin-based dental materials bond to teeth?",
+  "sw": "Mzunguko wa mnururisho huathirije jinsi vifaa vya meno vinavyotegemea utomvu vinavyoweza kushikamana na meno?"
+ },
+ "Farisogullari_2023": {
+  "en": "Which medicines reduce fatigue in people with inflammatory rheumatic diseases?",
+  "sw": "Ni dawa zipi zinazoweza kupunguza uchovu kwa watu wenye ugonjwa wa kuvimba kwa misuli?"
+ },
+ "Fejza_2023": {
+  "en": "How do extracellular matrix molecules interact with immune checkpoint inhibitors in cancer?",
+  "sw": "Molekuli za kiini cha nje ya chembe hushirikianaje na vizuizi vya mfumo wa kinga katika kansa?"
+ },
+ "Ferreira_2022": {
+  "en": "Does selenium supplementation affect blood sugar control in healthy rodents?",
+  "sw": "Je! virutubisho vya selenium huathiri udhibiti wa sukari ya damu katika popo wenye afya?"
+ },
+ "Giesen_2021": {
+  "en": "Which pain interventions can nurses use in hospitals and in the community?",
+  "sw": "Ni matibabu gani ya maumivu ambayo wauguzi wanaweza kutumia katika hospitali na katika jumuiya?"
+ },
+ "Greca_2023": {
+  "en": "How applicable is research on regression testing to real software projects?",
+  "sw": "Je, utafiti juu ya upimaji regression kutumika kwa miradi halisi ya programu?"
+ },
+ "Hall_2011": {
+  "en": "How well do models predict faults in software?",
+  "sw": "Mifano hutabiri kasoro za programu vizuri kadiri gani?"
+ },
+ "Hamaker_2022": {
+  "en": "How does geriatric assessment change the care and outcomes of older patients with cancer?",
+  "sw": "Tathmini ya wazee hubadilishaje utunzaji na matokeo ya wagonjwa wazee wenye saratani?"
+ },
+ "Hanlon_2022": {
+  "en": "How common is frailty in people with rheumatoid arthritis, and what is it associated with?",
+  "sw": "Udhaifu ni wa kawaida kadiri gani kwa watu wenye yabisi-kavu, nao huhusianishwa na nini?"
+ },
+ "Harms_2024": {
+  "en": "How do cities plan with nature to become more sustainable?",
+  "sw": "Jinsi gani miji kupanga na asili kuwa endelevu zaidi?"
+ },
+ "Hilfiker_2017": {
+  "en": "Do exercise and other non-drug interventions reduce fatigue in people with cancer?",
+  "sw": "Je, mazoezi na matibabu mengine yasiyohusisha dawa hupunguza uchovu wa watu wenye kansa?"
+ },
+ "Kapuka_2021": {
+  "en": "How is climate change affecting ecosystems in southern Africa, and what are the options for adapting?",
+  "sw": "Mabadiliko ya hali ya hewa yanaathirije mifumo ya ikolojia ya kusini mwa Afrika, na kuna njia gani za kukabiliana nayo?"
+ },
+ "Kerschbaumer_2022": {
+  "en": "How effective are disease-modifying drugs for rheumatoid arthritis?",
+  "sw": "Dawa za kubadili ugonjwa wa yabisi-kavu zina matokeo gani?"
+ },
+ "Kerschbaumer_2024a": {
+  "en": "How effective are medicines for psoriatic arthritis?",
+  "sw": "Dawa za ugonjwa wa yabisi-kavu zina matokeo gani?"
+ },
+ "Kerschbaumer_2024b": {
+  "en": "How safe are medicines for psoriatic arthritis?",
+  "sw": "Dawa za ugonjwa wa yabisi-kavu ni salama kadiri gani?"
+ },
+ "Lauper_2021": {
+  "en": "How are observational studies comparing the effectiveness of rheumatology treatments analysed and reported?",
+  "sw": "Uchunguzi wa uchunguzi unaolinganisha ufanisi wa matibabu ya ugonjwa wa yabisi-kavu huchunguzwa na kuripotiwaje?"
+ },
+ "Leenaars_2019": {
+  "en": "How do histamine and amino acid levels in the brain change between sleep and waking?",
+  "sw": "Viwango vya histamini na asidi-amino katika ubongo hubadilikaje kati ya kulala na kuamka?"
+ },
+ "Leenaars_2020": {
+  "en": "How do animal and human studies of methotrexate for rheumatoid arthritis differ in design?",
+  "sw": "Uchunguzi wa wanyama na wanadamu wa methotrexate kwa ugonjwa wa yabisi-kavu hutofautianaje katika kubuni?"
+ },
+ "Lewowski_2021": {
+  "en": "How reproducible is research on detecting code smells with machine learning?",
+  "sw": "Je, utafiti juu ya kugundua harufu za nambari na kujifunza mashine unaweza kurudishwa tena?"
+ },
+ "Low_2023": {
+  "en": "What do mixed farming and agroforestry mean for agricultural value chains?",
+  "sw": "Kilimo cha mchanganyiko na kilimo cha misitu ina maana gani kwa minyororo ya thamani ya kilimo?"
+ },
+ "Marques_2021": {
+  "en": "Do self-management interventions help people with inflammatory arthritis?",
+  "sw": "Je, matibabu ya kujidhibiti husaidia watu wenye yabisi-kavu?"
+ },
+ "Meijboom_2021": {
+  "en": "What happens when patients switch back from a biosimilar TNF inhibitor to the original medicine?",
+  "sw": "Ni nini hutukia wagonjwa wanaporudi kutoka kwa kizuizi cha TNF kwa dawa ya awali?"
+ },
+ "Mejean_2024": {
+  "en": "Do the impacts of climate change increase economic inequality?",
+  "sw": "Je, athari za mabadiliko ya hali ya hewa huongeza ukosefu wa usawa wa kiuchumi?"
+ },
+ "Mohamed_2023": {
+  "en": "Which biomarkers can detect non-small cell lung cancer early?",
+  "sw": "Ni viashiria gani vinavyoweza kugundua kansa ya mapafu isiyo ya chembe ndogo mapema?"
+ },
+ "Monschau_2025": {
+  "en": "What do reviews say about using health data generated by patients in digital health?",
+  "sw": "Maoni yanasema nini kuhusu kutumia data za afya zinazozalishwa na wagonjwa katika afya ya digital?"
+ },
+ "Moseng_2024": {
+  "en": "Which non-drug treatments work for hip and knee osteoarthritis?",
+  "sw": "Ni matibabu gani yasiyohusisha dawa yanayoweza kutibu yabisi-kavu ya kiuno na ya goti?"
+ },
+ "Muthu_2020": {
+  "en": "How fragile are the statistically significant results of randomised trials in spine surgery?",
+  "sw": "Matokeo ya majaribio ya randomized katika upasuaji wa uti wa mgongo ni dhaifu kadiri gani?"
+ },
+ "Nobrega-Dos_Santos_2023": {
+  "en": "How is the quality of teamwork measured in agile software development?",
+  "sw": "Jinsi gani ubora wa kazi ya timu kipimo katika maendeleo agile programu?"
+ },
+ "Parodis_2023a": {
+  "en": "Which non-drug treatments help people with systemic lupus erythematosus?",
+  "sw": "Ni matibabu gani yasiyohusisha dawa yanayowasaidia watu wenye ugonjwa wa systemic lupus erythematosus?"
+ },
+ "Parodis_2023b": {
+  "en": "Which non-drug treatments help people with systemic sclerosis?",
+  "sw": "Ni matibabu gani yasiyohusisha dawa yanayowasaidia watu wenye ugonjwa wa mfumo wa neva?"
+ },
+ "Pijls_2017": {
+  "en": "What is known about Ribbing disease and its treatment?",
+  "sw": "Ni nini kinachojulikana kuhusu ugonjwa wa Ribbing na matibabu yake?"
+ },
+ "Pijls_2018": {
+  "en": "How much do total knee replacement implants move over time?",
+  "sw": "Vifaa vya mguu vinaweza kusonga kadiri gani kwa wakati?"
+ },
+ "Pinos-Cisneros_2023": {
+  "en": "How are playful technologies used in hand therapy for children with cerebral palsy?",
+  "sw": "Teknolojia za kucheza hutumiwaje katika matibabu ya mikono kwa watoto wenye ugonjwa wa kupooza ubongo?"
+ },
+ "Ramiro_2015": {
+  "en": "How effective and safe are disease-modifying drugs for psoriatic arthritis?",
+  "sw": "Dawa za kurekebisha ugonjwa wa yabisi-kavu ni zenye matokeo na salama kadiri gani?"
+ },
+ "Ruggeri_2019": {
+  "en": "Do physical activity programmes improve the motor skills of children with autism?",
+  "sw": "Je, programu za mazoezi ya mwili huboresha uwezo wa watoto wenye ugonjwa wa akili?"
+ },
+ "Sanchez-Acedo_2023": {
+  "en": "How are virtual reality and the metaverse used in immersive journalism?",
+  "sw": "Uhalisi halisi na metaverse hutumiwaje katika uandishi wa habari?"
+ },
+ "Sanchez-Alvarez_2023": {
+  "en": "How are treatment outcomes and disease activity measured in giant cell arteritis?",
+  "sw": "Matokeo ya matibabu na utendaji wa ugonjwa hupimwaje katika arteritis ya chembe kubwa?"
+ },
+ "Santos_2018": {
+  "en": "How do code smells affect software development?",
+  "sw": "Jinsi gani code harufu kuathiri maendeleo ya programu?"
+ },
+ "Sep_2021": {
+  "en": "What affects how well rodents remember objects in their context?",
+  "sw": "Ni nini kinachoathiri jinsi ambavyo panya hukumbuka vitu katika muktadha?"
+ },
+ "Sepriano_2020": {
+  "en": "How safe are disease-modifying drugs for people with rheumatoid arthritis?",
+  "sw": "Dawa zinazobadili ugonjwa ni salama kadiri gani kwa watu wenye yabisi-kavu?"
+ },
+ "Sepriano_2022": {
+  "en": "What are the side effects of disease-modifying drugs for rheumatoid arthritis?",
+  "sw": "Ni nini madhara ya dawa zinazobadili ugonjwa wa yabisi-kavu?"
+ },
+ "Smid_2019": {
+  "en": "Does Bayesian estimation work better than frequentist estimation for structural equation models with small samples?",
+  "sw": "Je Bayesian makadirio kazi bora kuliko makadirio frequentist kwa mifano ya muundo equation na sampuli ndogo?"
+ },
+ "Tektonidou_2019": {
+  "en": "How should antiphospholipid syndrome be managed to prevent blood clots and pregnancy complications?",
+  "sw": "Sindromu ya antiphospholipid inapaswa kushughulikiwaje ili kuzuia kuganda kwa damu na matatizo ya ujauzito?"
+ },
+ "Tumkaya_2018": {
+  "en": "Which genes affect short-term memory in fruit flies?",
+  "sw": "Ni jeni zipi zinazoathiri kumbukumbu la muda mfupi la nzi wa matunda?"
+ },
+ "Viguie_2020": {
+  "en": "How will climate change affect the demand for energy?",
+  "sw": "Mabadiliko ya hali ya hewa yataathirije mahitaji ya nishati?"
+ },
+ "Walker_2018": {
+  "en": "Can the health effects of environmental exposures be passed down to later generations?",
+  "sw": "Je, madhara ya afya yanayosababishwa na mazingira yanaweza kupitishwa kwa vizazi vijavyo?"
+ },
+ "Ward_2020": {
+  "en": "Do training programmes on ADHD for teachers help teachers and pupils?",
+  "sw": "Je, programu za mafunzo juu ya ADHD kwa walimu kusaidia walimu na wanafunzi?"
+ },
+ "Wassenaar_2017": {
+  "en": "Does early-life exposure to bisphenol A cause obesity in rodents?",
+  "sw": "Je, kuambukizwa bisphenol A mapema maishani husababisha kunenepa sana kwa panya?"
+ },
+ "Webers_2022": {
+  "en": "How effective and safe are biological drugs for axial spondyloarthritis?",
+  "sw": "Dawa za kibiolojia za spondyloarthritis ni zenye matokeo na salama kadiri gani?"
+ },
+ "Williamson_2023": {
+  "en": "What drives the movement of eels in lakes and other still waters?",
+  "sw": "Ni nini kinachowachochea konokono kusafiri katika maziwa na maji mengine ya utulivu?"
+ },
+ "Wolters_2018": {
+  "en": "Do coronary heart disease and heart failure increase the risk of dementia?",
+  "sw": "Je, ugonjwa wa moyo na kushindwa kwa moyo huongeza hatari ya kupatwa na ugonjwa wa akili?"
+ },
+ "Zakeri-Nasrabadi_2023a": {
+  "en": "Which datasets are used to study code smells, and how are they validated?",
+  "sw": "Ni seti zipi za data zinazotumiwa kujifunza harufu, na zinathibitishwaje?"
+ },
+ "Zakeri-Nasrabadi_2023b": {
+  "en": "How is similar or duplicated source code detected and measured?",
+  "sw": "Jinsi gani sawa au duplicated chanzo code ni kugundua na kupimwa?"
+ },
+ "Zanframundo_2022": {
+  "en": "How is anti-synthetase syndrome defined and diagnosed?",
+  "sw": "Sindromu ya anti-synthase hufafanuliwaje na kugunduliwa?"
+ },
+ "de_Matteis_2024a": {
+  "en": "Are systemic juvenile idiopathic arthritis and adult-onset Still's disease the same disease?",
+  "sw": "Je, ugonjwa wa arthritis ya utotoni na maradhi ya watu wazima ni ugonjwa uleule?"
+ },
+ "de_Matteis_2024b": {
+  "en": "Which biomarkers can diagnose systemic juvenile idiopathic arthritis and adult-onset Still's disease?",
+  "sw": "Ni viashiria gani vya kibiolojia vinavyoweza kugundua yabisi-kavu ya utotoni na maradhi ya Still yanayotokea watu wazima?"
+ },
+ "van_Heugten_Breurkes_2022": {
+  "en": "How much do automated unit tests and acceptance tests overlap?",
+  "sw": "Kiasi gani ni majaribio automatiska kitengo na majaribio kukubalika kuingiliana?"
+ },
+ "van_Hoorn_2020": {
+  "en": "Which early-life factors increase the risk of developmental coordination disorder in children?",
+  "sw": "Ni mambo gani katika maisha ya mapema yanayoongeza hatari ya watoto kuathiriwa na matatizo ya ukuzi?"
+ },
+ "van_de_Schoot_2025": {
+  "en": "How do symptoms of post-traumatic stress change over time after a traumatic event?",
+  "sw": "Dalili za mfadhaiko wa baada ya msiba hubadilikaje baada ya msiba kutokea?"
+ },
+ "van_der_Valk_2021": {
+  "en": "Is long-term cortisol measured in hair linked to body weight and obesity?",
+  "sw": "Je, cortisol inayopimwa kwa muda mrefu katika nywele inahusiana na uzito wa mwili na kunenepa kupita kiasi?"
+ },
+ "van_der_Waal_2022": {
+  "en": "What role do older adults with cancer want to play in decisions about their treatment?",
+  "sw": "Watu wazima wenye umri mkubwa walio na kansa wanataka kuchukua daraka gani katika kufanya maamuzi kuhusu matibabu yao?"
+ }
+}

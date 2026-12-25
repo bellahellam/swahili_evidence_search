@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 428" font-family="Helvetica, Arial, sans-serif" font-size="11" role="img" aria-label="Recall per review for the LLM, English and Swahili questions">
+<rect width="680" height="428" fill="#ffffff"/>
+<circle cx="175" cy="16" r="5" fill="#257de0"/><text x="185" y="20" fill="#191919">English question</text><rect x="295" y="11" width="10" height="10" rx="1.5" fill="#f47230"/><text x="311" y="20" fill="#191919">Swahili question</text>
+<line x1="170" x2="170" y1="38" y2="386" stroke="#e4e4e4"/><text x="170" y="401" text-anchor="middle" fill="#666666">0.00</text>
+<line x1="287.5" x2="287.5" y1="38" y2="386" stroke="#e4e4e4"/><text x="287.5" y="401" text-anchor="middle" fill="#666666">0.25</text>
+<line x1="405.0" x2="405.0" y1="38" y2="386" stroke="#e4e4e4"/><text x="405.0" y="401" text-anchor="middle" fill="#666666">0.50</text>
+<line x1="522.5" x2="522.5" y1="38" y2="386" stroke="#e4e4e4"/><text x="522.5" y="401" text-anchor="middle" fill="#666666">0.75</text>
+<line x1="640" x2="640" y1="38" y2="386" stroke="#e4e4e4"/><text x="640" y="401" text-anchor="middle" fill="#666666">1.00</text>
+<text x="160" y="54" text-anchor="end" fill="#191919">Moran 2020</text><line x1="603.8" x2="314.6" y1="50" y2="50" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="309.6" y="45" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="603.8" cy="50" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="304.6" y="54" text-anchor="end" fill="#666666">0.31</text><text x="612.8" y="54" fill="#666666">0.92</text>
+<text x="160" y="71" text-anchor="end" fill="#191919">van Dis 2019</text><line x1="569.5" x2="358.0" y1="67" y2="67" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="353.0" y="62" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="569.5" cy="67" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="348.0" y="71" text-anchor="end" fill="#666666">0.40</text><text x="578.5" y="71" fill="#666666">0.85</text>
+<text x="160" y="88" text-anchor="end" fill="#191919">Seghers 2022</text><line x1="640.0" x2="463.8" y1="84" y2="84" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="458.8" y="79" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="640.0" cy="84" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="453.8" y="88" text-anchor="end" fill="#666666">0.62</text><text x="649.0" y="88" fill="#666666">1.00</text>
+<text x="160" y="105" text-anchor="end" fill="#191919">van Ballegooijen 2024</text><line x1="602.2" x2="548.2" y1="101" y2="101" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="543.2" y="96" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="602.2" cy="101" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="122" text-anchor="end" fill="#191919">Quevedo 2023</text><line x1="640.0" x2="587.8" y1="118" y2="118" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="582.8" y="113" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="640.0" cy="118" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="139" text-anchor="end" fill="#191919">Toffalini 2021</text><line x1="618.6" x2="575.9" y1="135" y2="135" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="570.9" y="130" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="618.6" cy="135" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="156" text-anchor="end" fill="#191919">Endedijk 2021</text><line x1="523.8" x2="486.9" y1="152" y2="152" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="481.9" y="147" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="523.8" cy="152" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="173" text-anchor="end" fill="#191919">Rinne 2021</text><line x1="460.7" x2="431.6" y1="169" y2="169" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="426.6" y="164" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="460.7" cy="169" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="190" text-anchor="end" fill="#191919">Menon 2022</text><line x1="613.1" x2="586.3" y1="186" y2="186" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="581.3" y="181" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="613.1" cy="186" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="207" text-anchor="end" fill="#191919">Ali 2024</text><line x1="577.3" x2="561.7" y1="203" y2="203" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="556.7" y="198" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="577.3" cy="203" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="224" text-anchor="end" fill="#191919">Maciel 2024</text><line x1="564.2" x2="549.0" y1="220" y2="220" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="544.0" y="215" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="564.2" cy="220" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="241" text-anchor="end" fill="#191919">Anmarkrud 2021</text><line x1="640.0" x2="640.0" y1="237" y2="237" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="635.0" y="232" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="640.0" cy="237" r="3" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="258" text-anchor="end" fill="#191919">Brouwer 2019</text><line x1="640.0" x2="640.0" y1="254" y2="254" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="635.0" y="249" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="640.0" cy="254" r="3" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="275" text-anchor="end" fill="#191919">Filges 2018</text><line x1="640.0" x2="640.0" y1="271" y2="271" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="635.0" y="266" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="640.0" cy="271" r="3" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="292" text-anchor="end" fill="#191919">Oliveira 2021</text><line x1="529.4" x2="529.4" y1="288" y2="288" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="524.4" y="283" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="529.4" cy="288" r="3" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="309" text-anchor="end" fill="#191919">Taschner 2024</text><line x1="529.4" x2="529.4" y1="305" y2="305" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="524.4" y="300" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="529.4" cy="305" r="3" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="326" text-anchor="end" fill="#191919">Verdugo-Castro 2022</text><line x1="452.0" x2="452.0" y1="322" y2="322" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="447.0" y="317" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="452.0" cy="322" r="3" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="343" text-anchor="end" fill="#191919">Xu 2022</text><line x1="595.2" x2="617.6" y1="339" y2="339" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="612.6" y="334" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="595.2" cy="339" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="360" text-anchor="end" fill="#191919">Adamo 2021</text><line x1="581.2" x2="610.6" y1="356" y2="356" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="605.6" y="351" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="581.2" cy="356" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="160" y="377" text-anchor="end" fill="#191919">Fong 2021</text><line x1="554.5" x2="586.6" y1="373" y2="373" stroke="#b5b5b5" stroke-width="2"/>
+<rect x="581.6" y="368" width="10" height="10" rx="1.5" fill="#f47230" stroke="#fff" stroke-width="1.5"/><circle cx="554.5" cy="373" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="405.0" y="420" text-anchor="middle" fill="#666666">Recall in the top 20% of papers</text></svg>

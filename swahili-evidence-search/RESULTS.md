@@ -1,6 +1,6 @@
 # Experiment 1: the Swahili gap (run on molab, 24 December 2026)
 
-Transcribed from the printed output of `gap.py`. Verify against `gap_results/per_review.csv` once downloaded.
+Verified 25 December 2026: every mean and interval recomputed from `gap_results/per_review.csv`; the questions match the locked file.
 Main test: 20 reviews. Mean recall in the top 20% of papers; differences have 95% paired bootstrap intervals over reviews.
 
 | System | English | Swahili | Swahili translated to English | English - Swahili | Translated - Swahili | English - Translated |
@@ -17,7 +17,7 @@ make it easier to translate back than natural speech; an interval that includes 
 
 # Experiment 2: the fine-tuned screener (run on molab, reported 25 December 2026)
 
-Transcribed from the printed output of `screen.main()`. Verify against `screen_results/per_review.csv` once downloaded.
+Verified 25 December 2026: every mean and interval recomputed from `screen_results/per_review.csv`; the settings match `screen.py`.
 Rules: `ANALYSIS_PLAN_2.md`. The LLM comparison is at the end of this file.
 
 **Primary test: no win.** tuned on Swahili minus AfriE5 on translated Swahili, recall@20%, 20 main reviews:
@@ -37,11 +37,12 @@ Main test, mean recall in the top 10% / top 20% of papers:
 | tuned sw - zero sw | +0.105 [+0.032, +0.178] | +0.105 [+0.034, +0.179] | secondary |
 | tuned en - zero en | +0.105 [+0.041, +0.173] | +0.098 [+0.038, +0.158] | secondary |
 | tuned en - tuned sw | +0.080 [+0.040, +0.134] | +0.062 [+0.021, +0.107] | secondary |
+| zero en - zero sw | +0.080 [+0.023, +0.133] | +0.068 [+0.023, +0.114] | added afterwards for comparison |
 | tuned en - AfriE5 en | +0.063 [+0.001, +0.119] | +0.067 [+0.005, +0.129] | in the code before the run, not named in the plan |
 | tuned sw - tuned translated | -0.063 [-0.123, -0.014] | -0.040 [-0.100, +0.016] | in the code before the run, not named in the plan |
 
 Tuned translated minus AfriE5 translated is +0.065 (0.779 - 0.714). This comparison was chosen AFTER seeing the results, so it is
-exploratory; its interval is still to be computed.
+exploratory; its interval is in the last section.
 
 Speed: the tuned screener scored 549 papers/s on an RTX Pro 6000. Do not set this against the 77 s/query in the World Bank paper
 as a like-for-like speed-up: the model, hardware and setup differ.
@@ -73,7 +74,10 @@ The LLM was not run on translated questions, so we cannot say whether translatio
 Chosen on 25 December 2026, AFTER seeing the results above but before running it. Everything it prints is exploratory.
 Two-stage screening: the tuned screener ranks all papers, the LLM re-orders only the top 30% or 50%. Both cut-offs are reported.
 
-Run on molab, 25 December 2026. Transcribed from the printout; not yet checked against `results.zip`.
+Run on molab, 25 December 2026, and rechecked on another computer from the scores in `results.zip`. The zip holds no include/exclude
+labels, so they were worked out from how the sample was drawn and accepted only if they reproduced every recorded value. This gave
+one exact answer for 19 of the 20 reviews. For Rinne_2021 no labelling was found in the time allowed, so its two-stage values were inferred
+from the printed averages. On that basis every two-stage mean difference and interval below agrees to within 0.001. The speeds match the saved files.
 
 | Recall@20% difference | Mean and 95% interval |
 |---|---|

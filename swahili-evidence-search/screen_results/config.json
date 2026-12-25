@@ -1,0 +1,1 @@
+{"model": "BAAI/bge-reranker-v2-m3", "rev": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e", "max_length": 512, "epochs": 2, "lr": 1e-05, "weight_decay": 0.01, "warmup": 0.1, "negatives": 7, "groups_per_batch": 8, "cap": 64, "k": 5, "seed": 0, "llm": "Qwen/Qwen3.8-27B", "llm_rev": "37561816e66b5b9153b1b64c10968c18c1e6f4a0", "llm_excluded": 400}

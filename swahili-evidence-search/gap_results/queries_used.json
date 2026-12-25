@@ -1,0 +1,212 @@
+{
+ "Adamo_2021": {
+  "main": true,
+  "en": "What elements make up a business process model?",
+  "sw": "Ni vipengele vipi vinavyounda modeli ya mchakato wa biashara?",
+  "sw_raw": "Modeli ya mchakato wa biashara inaundwa na vipengele gani?",
+  "sw_to_en": "What are the elements that make up a business process model?"
+ },
+ "Ali_2024": {
+  "main": true,
+  "en": "How can event log data be used to find and analyse waiting times in business processes?",
+  "sw": "Vipi data ya kumbukumbu za matukio inaweza kutumika kutambua na kuchambua muda wa kusubiri katika michakato ya biashara?",
+  "sw_raw": "Data ya kumbukumbu za matukio inawezaje kutumika kutambua na kuchambua muda wa kusubiri katika michakato ya biashara?",
+  "sw_to_en": "How can event log data be used to identify and analyze wait times in business processes?"
+ },
+ "Anmarkrud_2021": {
+  "main": true,
+  "en": "How do differences between individual readers affect how they evaluate and use sources of information?",
+  "sw": "Tofauti kati ya wasomaji zinaathiri vipi jinsi wanavyotathmini na kutumia vyanzo vya habari?",
+  "sw_raw": "Tofauti kati ya wasomaji zinaathiri vipi jinsi wanavyotathmini na kutumia vyanzo vya habari?",
+  "sw_to_en": "How do differences in readership affect how readers evaluate and use news sources?"
+ },
+ "Brouwer_2019": {
+  "main": true,
+  "en": "Which psychological factors predict relapse or recurrence of depression?",
+  "sw": "Ni mambo gani ya kisaikolojia yanayotabiri kurudi tena kwa ugonjwa wa sonona?",
+  "sw_raw": "Ni mambo gani ya kisaikolojia yanayotabiri kurudi tena kwa ugonjwa wa sonona?",
+  "sw_to_en": "What psychological factors predict the return of measles?"
+ },
+ "Endedijk_2021": {
+  "main": true,
+  "en": "Is the quality of the teacher-student relationship linked to students' relationships with their classmates?",
+  "sw": "Je, ubora wa uhusiano kati ya mwalimu na mwanafunzi unahusiana na mahusiano ya wanafunzi na wenzao darasani?",
+  "sw_raw": "Je, ubora wa uhusiano kati ya mwalimu na mwanafunzi unahusiana na mahusiano ya wanafunzi na wenzao darasani?",
+  "sw_to_en": "Does the quality of the relationship between teacher and student have a bearing on the relationship between students and classmates?"
+ },
+ "Filges_2018": {
+  "main": true,
+  "en": "Do smaller class sizes improve student achievement in primary and secondary schools?",
+  "sw": "Je, kupunguza idadi ya wanafunzi darasani huboresha matokeo ya wanafunzi katika shule za msingi na sekondari?",
+  "sw_raw": "Je, kupunguza idadi ya wanafunzi darasani huboresha matokeo ya wanafunzi katika shule za msingi na sekondari?",
+  "sw_to_en": "Does reducing the number of students in a classroom improve students' grades in elementary and secondary schools?"
+ },
+ "Fong_2021": {
+  "main": true,
+  "en": "How are students' learning and study strategies related to their academic achievement?",
+  "sw": "Mikakati ya wanafunzi ya kujifunza na kusoma inahusiana vipi na mafanikio yao kielimu?",
+  "sw_raw": "Mikakati ya wanafunzi ya kujifunza na kusoma inahusiana vipi na mafanikio yao kitaaluma?",
+  "sw_to_en": "How are students' study and reading strategies related to their academic success?"
+ },
+ "Maciel_2024": {
+  "main": true,
+  "en": "Is insecure attachment in adults linked to suicidal thoughts and suicide attempts?",
+  "sw": "Je, kutojihisi salama katika mahusiano ya karibu kwa watu wazima kunahusiana na mawazo ya kujiua na majaribio ya kujiua?",
+  "sw_raw": "Je, kutojihisi salama katika mahusiano ya karibu kwa watu wazima kunahusiana na mawazo ya kujiua na majaribio ya kujiua?",
+  "sw_to_en": "Is insecurity in close adult relationships linked to suicidal thoughts and attempts?"
+ },
+ "Menon_2022": {
+  "main": true,
+  "en": "How do environmental exposures affect human health, according to systematic reviews?",
+  "sw": "Kulingana na mapitio ya kimfumo, mfiduo wa mambo ya kimazingira unaathiri vipi afya ya binadamu?",
+  "sw_raw": "Kulingana na mapitio ya kimfumo, mfiduo wa mambo ya kimazingira unaathiri vipi afya ya binadamu?",
+  "sw_to_en": "According to a systematic review, how does exposure to environmental factors affect human health?"
+ },
+ "Moran_2020": {
+  "main": true,
+  "en": "Does poor nutrition make animals take more risks?",
+  "sw": "Je, lishe duni huwafanya wanyama wajihatarishe zaidi?",
+  "sw_raw": "Je, lishe duni huwafanya wanyama wajihatarishe zaidi?",
+  "sw_to_en": "Does malnutrition make animals more vulnerable?"
+ },
+ "Oliveira_2021": {
+  "main": true,
+  "en": "Do social and emotional learning programmes for teachers improve teachers' own wellbeing and work?",
+  "sw": "Je, programu za ujifunzaji wa kijamii na kihisia kwa walimu huboresha ustawi na kazi ya walimu wenyewe?",
+  "sw_raw": "Je, programu za ujifunzaji wa kijamii na kihisia kwa walimu huboresha ustawi na kazi ya walimu wenyewe?",
+  "sw_to_en": "Do social and emotional learning programs for teachers improve the well-being and work of teachers themselves?"
+ },
+ "Quevedo_2023": {
+  "main": true,
+  "en": "How is natural language processing used in the legal field?",
+  "sw": "Uchakataji wa lugha asilia unatumikaje katika nyanja ya sheria?",
+  "sw_raw": "Uchakataji wa lugha asilia unatumikaje katika nyanja ya sheria?",
+  "sw_to_en": "How is native-language processing used in the legal field?"
+ },
+ "Rinne_2021": {
+  "main": true,
+  "en": "How does the physical environment affect people's physical activity?",
+  "sw": "Mazingira yanayowazunguka watu yanaathiri vipi mazoezi ya mwili?",
+  "sw_raw": "Mazingira yanayowazunguka watu yanaathiri vipi shughuli zao za mwili?",
+  "sw_to_en": "How does the environment affect physical exercise?"
+ },
+ "Seghers_2022": {
+  "main": true,
+  "en": "Which treatment outcomes matter most to older patients with cancer?",
+  "sw": "Ni matokeo gani ya matibabu yaliyo muhimu zaidi kwa wagonjwa wazee wa saratani?",
+  "sw_raw": "Ni matokeo gani ya matibabu yaliyo muhimu zaidi kwa wagonjwa wazee wa saratani?",
+  "sw_to_en": "What are the most important medical outcomes for elderly cancer patients?"
+ },
+ "Taschner_2024": {
+  "main": true,
+  "en": "Which training programmes increase teachers' belief in their own ability to teach?",
+  "sw": "Ni programu gani za mafunzo zinazoongeza imani ya walimu katika uwezo wao wa kufundisha?",
+  "sw_raw": "Ni programu gani za mafunzo zinazoongeza imani ya walimu katika uwezo wao wa kufundisha?",
+  "sw_to_en": "What training programs strengthen teachers' confidence in their teaching abilities?"
+ },
+ "Toffalini_2021": {
+  "main": true,
+  "en": "Which treatments improve reading in people with dyslexia?",
+  "sw": "Ni tiba gani zinazoboresha uwezo wa kusoma kwa watu wenye disleksia?",
+  "sw_raw": "Ni tiba gani zinazoboresha uwezo wa kusoma kwa watu wenye disleksia?",
+  "sw_to_en": "What treatments improve the reading ability of dyslexics?"
+ },
+ "Verdugo-Castro_2022": {
+  "main": true,
+  "en": "What explains the gender gap among students in science, technology, engineering and mathematics in higher education?",
+  "sw": "Ni nini kinachosababisha pengo la kijinsia miongoni mwa wanafunzi wa sayansi, teknolojia, uhandisi na hisabati katika elimu ya juu?",
+  "sw_raw": "Ni nini kinachosababisha pengo la kijinsia miongoni mwa wanafunzi wa sayansi, teknolojia, uhandisi na hisabati katika elimu ya juu?",
+  "sw_to_en": "What causes the gender gap among science, technology, engineering, and mathematics students in higher education?"
+ },
+ "Xu_2022": {
+  "main": true,
+  "en": "What do international students in higher education need, expect and experience?",
+  "sw": "Wanafunzi wa kimataifa katika elimu ya juu wana mahitaji, matarajio na uzoefu gani?",
+  "sw_raw": "Wanafunzi wa kimataifa katika elimu ya juu wana mahitaji, matarajio na uzoefu gani?",
+  "sw_to_en": "What are the needs, expectations, and experiences of international students in higher education?"
+ },
+ "van_Ballegooijen_2024": {
+  "main": true,
+  "en": "Does psychotherapy reduce suicidal thoughts and suicide attempts?",
+  "sw": "Je, tiba ya kisaikolojia hupunguza mawazo ya kujiua na majaribio ya kujiua?",
+  "sw_raw": "Je, tiba ya kisaikolojia hupunguza mawazo ya kujiua na majaribio ya kujiua?",
+  "sw_to_en": "Does psychotherapy reduce suicidal thoughts and attempts?"
+ },
+ "van_Dis_2019": {
+  "main": true,
+  "en": "Do the benefits of cognitive behavioural therapy for anxiety disorders last over the long term?",
+  "sw": "Je, manufaa ya tiba ya utambuzi na tabia kwa matatizo ya wasiwasi hudumu kwa muda mrefu?",
+  "sw_raw": "Je, manufaa ya tiba ya utambuzi na tabia kwa matatizo ya wasiwasi hudumu kwa muda mrefu?",
+  "sw_to_en": "Are the benefits of cognitive behavioral therapy for anxiety disorders long-lasting?"
+ },
+ "Cinquin_2018": {
+  "main": false,
+  "en": "How accessible is online learning for people with cognitive disabilities?",
+  "sw": "Mafunzo ya mtandaoni yanafikika kwa kiasi gani kwa watu wenye ulemavu wa utambuzi?",
+  "sw_raw": "Mafunzo ya mtandaoni yanafikika kwa kiasi gani kwa watu wenye ulemavu wa utambuzi?",
+  "sw_to_en": "How accessible is online education for people with intellectual disabilities?"
+ },
+ "Clark_2021": {
+  "main": false,
+  "en": "Does seeing the written form of words help children with language or developmental disorders learn new words?",
+  "sw": "Je, kuona maneno yakiwa yameandikwa huwasaidia watoto wenye matatizo ya lugha au ya ukuaji kujifunza maneno mapya?",
+  "sw_raw": "Je, kuona maneno yakiwa yameandikwa huwasaidia watoto wenye matatizo ya lugha au ya ukuaji kujifunza maneno mapya?",
+  "sw_to_en": "Does seeing words in writing help children with language or developmental disabilities to learn new words?"
+ },
+ "Filges_2022": {
+  "main": false,
+  "en": "Does combining classroom teaching with community service improve students' academic success?",
+  "sw": "Je, kuunganisha masomo ya darasani na huduma kwa jamii huboresha mafanikio ya wanafunzi kitaaluma?",
+  "sw_raw": "Je, kuunganisha masomo ya darasani na huduma kwa jamii huboresha mafanikio ya wanafunzi kitaaluma?",
+  "sw_to_en": "Does combining classroom study with community service improve student academic achievement?"
+ },
+ "Noetel_2021": {
+  "main": false,
+  "en": "Which multimedia design principles improve learning?",
+  "sw": "Ni kanuni gani za usanifu wa medianuwai zinazoboresha ujifunzaji?",
+  "sw_raw": "Ni kanuni gani za usanifu wa medianuwai zinazoboresha ujifunzaji?",
+  "sw_to_en": "What are the principles of multimedia design that improve learning?"
+ },
+ "Oud_2018": {
+  "main": false,
+  "en": "Which psychotherapies work for adults with borderline personality disorder?",
+  "sw": "Ni tiba gani za kisaikolojia zinazowasaidia watu wazima wenye tatizo la haiba ya mpakani?",
+  "sw_raw": "Ni tiba gani za kisaikolojia zinazowasaidia watu wazima wenye tatizo la haiba ya mpakani?",
+  "sw_to_en": "What psychological treatments help adults with borderline personality disorder?"
+ },
+ "Roberts_2021": {
+  "main": false,
+  "en": "How effective are reading interventions for children in the early grades who struggle with reading?",
+  "sw": "Programu za kuwasaidia watoto wa madarasa ya mwanzo wenye ugumu wa kusoma zina ufanisi kiasi gani?",
+  "sw_raw": "Programu za kuwasaidia watoto wa darasa la kwanza hadi la tatu wenye ugumu wa kusoma zina ufanisi kiasi gani?",
+  "sw_to_en": "How effective are programs to help elementary-school children with reading difficulties?"
+ },
+ "Sanchez-Gomez_2024": {
+  "main": false,
+  "en": "How can the oral storytelling skills of children and adolescents with intellectual disabilities be assessed?",
+  "sw": "Ujuzi wa kusimulia hadithi kwa mdomo wa watoto na vijana wenye ulemavu wa akili unawezaje kupimwa?",
+  "sw_raw": "Ujuzi wa kusimulia hadithi kwa mdomo wa watoto na vijana wenye ulemavu wa akili unawezaje kupimwa?",
+  "sw_to_en": "How can the oral storytelling skills of children and adolescents with intellectual disabilities be tested?"
+ },
+ "Theobald_2021": {
+  "main": false,
+  "en": "Does training university students to manage their own learning improve their academic performance?",
+  "sw": "Je, kuwafundisha wanafunzi wa vyuo vikuu jinsi ya kusimamia ujifunzaji wao wenyewe huboresha matokeo yao kitaaluma?",
+  "sw_raw": "Je, kuwafundisha wanafunzi wa vyuo vikuu jinsi ya kusimamia ujifunzaji wao wenyewe huboresha matokeo yao kitaaluma?",
+  "sw_to_en": "Does teaching college students how to manage their own learning improve their academic performance?"
+ },
+ "Wijnen_2024": {
+  "main": false,
+  "en": "What impact do climate communication activities by scientists have?",
+  "sw": "Shughuli za wanasayansi za kuwasilisha taarifa kuhusu tabianchi zina matokeo gani?",
+  "sw_raw": "Shughuli za wanasayansi za kuwasilisha taarifa kuhusu tabianchi zina matokeo gani?",
+  "sw_to_en": "What are the results of scientists' efforts to transmit information about the environment?"
+ },
+ "Zinsser_2022": {
+  "main": false,
+  "en": "How common is suspension and expulsion of young children from preschool and childcare, and what predicts it?",
+  "sw": "Kusimamishwa na kufukuzwa kwa watoto wadogo katika shule za awali na vituo vya malezi ni jambo la kawaida kiasi gani, na ni mambo gani yanayolitabiri?",
+  "sw_raw": "Kusimamishwa na kufukuzwa kwa watoto wadogo katika shule za awali na vituo vya malezi ni jambo la kawaida kiasi gani, na ni mambo gani yanayolitabiri?",
+  "sw_to_en": "How common is the suspension and expulsion of young children from preschools and foster homes, and what factors foreshadow this?"
+ }
+}
