@@ -108,10 +108,6 @@ The LLM lost 0.092 [0.025, 0.175] in Swahili on average, but three reviews accou
 2. Collect questions from Swahili-speaking policy staff in their own words.
 3. Test whether disagreement between the English and Swahili rankings can warn users that a search may be missing studies.
 
-## How AI was used
-
-I used Claude, an AI assistant, as a coding and writing partner. It helped design the study, drafted the questions, wrote the code and drafted this report. I directed the project, checked and corrected the Swahili questions, and ran the experiments.
-
 ## References
 
 1. Martinelli, G., Martinez Lorenzo, A. C., Garg, S., Wang, L., Orlando, R., Piriyatamwong, P., & Fraiberger, S. P. (2026). Nothing Left Behind: Embedding Retrieval and Language Model Screening for High Recall Evidence Search. [arXiv:2610.36910](https://arxiv.org/abs/2610.36910).
